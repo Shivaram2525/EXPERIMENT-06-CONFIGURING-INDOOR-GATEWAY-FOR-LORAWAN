@@ -1,5 +1,9 @@
 # EXPERIMENT-06-CONFIGURING-INDOOR-GATEWAY-FOR-LORAWAN
 
+## DATE : 04-12-2026
+## NAME : Shivaram M.
+## ROLL NO : 212223040195
+
 ## Aim: 
 
 To  configure  Dragino LPS8 Indoor LoRaWAN gateway for things  network .
@@ -119,7 +123,7 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 
 ## OUTPUT 
-
+![Dragino LPS8 System Overview](https://github.com/user-attachments/assets/d83a3482-35ef-4dc5-8f9a-284209b07773)
 
 
 
